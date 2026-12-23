@@ -1,6 +1,6 @@
 ---
 name: browser-use
-description: Use Browser Use on Windows: let Python agents inspect pages, fill forms, click through multi-step tasks and extract structured data.
+description: "Use Browser Use on Windows: let Python agents inspect pages, fill forms, click through multi-step tasks and extract structured data."
 ---
 
 # Browser Use
